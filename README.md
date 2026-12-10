@@ -1,6 +1,6 @@
 # Talha Siddiqui — Interactive Full Stack Developer Portfolio
 
-A responsive React + Vite portfolio prepared for deployment on Vercel.
+A responsive React + Vite portfolio prepared for deployment on Vercel. The build script invokes Vite through Node directly to avoid executable-link permission issues in restricted build environments.
 
 ## Features
 
@@ -22,6 +22,9 @@ npm run dev
 ```
 
 ## Production build
+
+The project explicitly approves the `esbuild` install script in `package.json` because Vite uses esbuild during production builds. This is limited to that dependency.
+
 
 ```bash
 npm run build
