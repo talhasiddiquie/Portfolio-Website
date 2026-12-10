@@ -62,7 +62,7 @@ function App() {
     <div className="scroll-progress" style={{ width: `${scrollProgress}%` }}/>
     <div className="ambient ambient-one"/><div className="ambient ambient-two"/>
     <header className="header">
-      <a className="brand" href="#home" onClick={closeMenu}><img className="brand-logo" src="/logo-ts.png" alt="TS logo"/><span>talha<span className="brand-dot">.</span><small className="brand-subtitle">FULL STACK DEVELOPER</small></span></a>
+      <a className="brand brand-header" href="#home" onClick={closeMenu} aria-label="Talha Siddiqui home"><img className="brand-wordmark" src="/logo-header.webp" alt="TS — Talha Siddiqui, Full Stack Developer"/></a>
       <button className="menu-toggle" aria-label="Toggle navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X/> : <Menu/>}</button>
       <nav className={menuOpen ? 'nav nav-open' : 'nav'}>
         {[['About','#about'],['Experience','#experience'],['Services','#services'],['Work','#work'],['Contact','#contact']].map(([label,href]) => <a key={label} href={href} onClick={closeMenu}>{label}</a>)}
